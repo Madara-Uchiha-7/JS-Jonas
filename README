@@ -1,0 +1,63 @@
+// ------------------------------------------
+// I am using below extensions:
+// 1. Better comments:
+// My .json code for better comments:
+// "better-comments.tags": [
+// {
+// "tag": "!",
+// "color": "#FF2D00",
+// "strikethrough": false,
+// "underline": false,
+// "backgroundColor": "transparent",
+// "bold": false,
+// "italic": false
+// },
+// {
+// "tag": "-",
+// "color": "#7FFFD4",
+// "strikethrough": false,
+// "underline": false,
+// "backgroundColor": "transparent",
+// "bold": false,
+// "italic": false
+// },
+// {
+// "tag": "//",
+// "color": "#474747",
+// "strikethrough": true,
+// "underline": false,
+// "backgroundColor": "transparent",
+// "bold": false,
+// "italic": false
+// },
+// {
+// "tag": "_",
+// "color": "#FF8C00",
+// "strikethrough": false,
+// "underline": false,
+// "backgroundColor": "transparent",
+// "bold": false,
+// "italic": false
+// },
+// {
+// "tag": ".",
+// "color": "#98C379",
+// "strikethrough": false,
+// "underline": false,
+// "backgroundColor": "transparent",
+// "bold": false,
+// "italic": false
+// }
+// ]
+
+// Format I am following for this better comments.
+//! -> For title and Notes and important lines.
+//. -> For Project information and normal comments.
+//- -> For info of the Notes and important lines.
+//* -> To highlight some sub point.
+
+// ------------------------------------------
+// We can add emoji using :-> Windows key + .
+
+// ------------------------------------------
+// CSS files is of teacher not mine.

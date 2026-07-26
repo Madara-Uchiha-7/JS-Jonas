@@ -1,0 +1,92 @@
+When we send the request from thr browser and the response comes
+from the server in web api or online api, then this process is called
+Request Response Model
+or
+Client Server Architecture.
+
+Lets consider the last example URL.
+https://restcountries.com/v3.1/name/
+
+https : Protocol.
+It will be either http or https.
+This shows that this protocol will be used on this connection.
+
+v3.1/name:
+This is the resource that we want to access from the domain.
+
+restcountries.com :
+Domain name. This domain name is in readable format for us.
+So, we need a way to convert the domain name to the read address of the server.
+That is done by the DNS(Domain Name Server). DNS are the phonebooks of the
+internet. DNS will check the address for this domain name and this is done by our
+internet service provider.
+For e.g.
+The url will become
+https://104.27.142.889:443
+104.27.142.889 :-> IP address
+443 :-> Port Number. 443 is default port number for HTTPS and 80 for HTTP.
+
+Once we have the IP address, the TCP/IP socket connection is established
+between the browser and server.
+
+TCP :
+Transmission control protocol.
+
+IP:
+Internet protocol.
+
+TCP and IP defines how the data should travel through the web.
+
+Once all this is done, then we make the HTTP request.
+HTTP : Hypertext Transfer Protocol. This is the communication protocal.
+It defines rules for client and browser while communication.
+
+Request normally looks like this:
+GET /v3.1/name/PT HTTP/1.1 -----------> Start line: HTTP Method + request target + http version
+HOST: www.google.com -----------------> HTTP Request Header
+User-Agent: Mozilla/5.0 --------------> HTTP Request Header
+Accept-Language: en-US ---------------> HTTP Request Header
+
+<BODY> -------------------------------> Request Body. (Only when sending data to server e.g. POST)
+
+Like GET, there are POST to send data, PUT and PATCH to modify the data.
+/v3.1/name/ :-> This is where the resource that we want to access from the domain is sent.
+This start line is sent as the target in the HTTP Request.
+It the target was empty that is only / then we accesss main website.
+
+HTTP Request Header is nothing but some information about the request.
+There are many things in HTTP request headers. Above is just a small example.
+
+Diff in HTTP and HTTPS is, HTTPS is encrypted using TLS and SSL which are sort of prototcols.
+
+Once all this is done, we get HTTP Response.
+The HTTP Response message somewhat looks similar to the HTTP Request.
+HTTP/1 200 OK ------------------------> Start line: Status code and message.
+Date: Fri, 18 Jan 2021 ---------------> HTTP Response Header
+Content-Type: text/html --------------> HTTP Response Header
+Transfer-Encoding: chunked. ----------> HTTP Response Header
+
+<BODY> -------------------------------> Response Body.
+
+HTTP/1 200 OK :-> Tells client if request is success of failed.
+200 means Okay.
+404 means page not found.
+
+HTTP Response Header :-> Information about the response. We can make our own too.
+
+Response Body :-> Contains the JSON Data or HTML of the web page that we need.
+
+For our last example when we did one request we got one response. This happens for API.
+But if this is the Web page resonse then we get many responses.
+The first we get HTML page. This HTML file is scanned by the browser to check all the assets it needs
+in order to build the entire web page like JS, CSS, images. Then for each different file there will be
+new HTTP Request is made to the server.
+
+Bit info about TCP/IP:
+They defines how data should travel through web.
+The job of TCP is to break the request and responses down into thousands of chunks called packets
+before they are sent. Once these small packets arrives the destination, TCP will re-assemble all the
+packets into the original request or response.
+This is necessary so that each packet can take different route through the internet because this way
+the message arrives at the destination as quick as possible.
+Now, as the second part, job of the IP protocol is to actully send and route these packets through the internet.It makes sure that it arrives to the destination it should go using IP Addresses on each packet.
